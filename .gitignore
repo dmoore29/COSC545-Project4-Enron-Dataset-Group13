@@ -1,0 +1,79 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ---------------------------
+# Virtual environments
+# ---------------------------
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ---------------------------
+# Jupyter / Colab
+# ---------------------------
+.ipynb_checkpoints/
+*.ipynb~ 
+*.bak
+
+# ---------------------------
+# OS files
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Logs / caches
+# ---------------------------
+*.log
+*.out
+*.tmp
+*.swp
+.cache/
+pip-log.txt
+pytest_cache/
+
+# ---------------------------
+# Data and outputs
+# ---------------------------
+data/
+datasets/
+maildir/
+*.csv
+*.tsv
+*.json
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.pkl
+*.db
+
+# ---------------------------
+# Credentials / configs
+# ---------------------------
+*.env
+.env.*
+*.ini
+*.cfg
+*.conf
+secrets.json
+token.json
+credentials.json
+
+# ---------------------------
+# Jupyter runtime
+# ---------------------------
+.ipython/
+.jupyter/
+profile_default/
+
